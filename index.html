@@ -1,0 +1,3047 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahmudjonov Fayzulloh — IT Mutaxassisi & Prompt Injener | IT Specialist & Prompt Engineer</title>
+  <meta name="description" content="Mahmudjonov Fayzulloh - IT Mutaxassisi, Prompt Injener, Linux/Windows Tizim Administratori shaxsiy portfoliosi va AI Egizagi.">
+  <meta name="author" content="Mahmudjonov Fayzulloh">
+  <meta name="theme-color" content="#080C14">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Mahmudjonov Fayzulloh — IT Mutaxassisi & Prompt Injener">
+  <meta property="og:description" content="Mahmudjonov Fayzullohning shaxsiy portfoliosi va AI Egizagi. Prompt Injenering va Tizim Administratsiyasi.">
+  <meta property="og:image" content="cv-image.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Outfit & Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    /* ==========================================================================
+       1. CORE DESIGN SYSTEM & VARIABLES (Linear + Vercel Dark Style)
+       ========================================================================== */
+    :root {
+      --bg-dark: #080C14;
+      --bg-elevated: #0F172A;
+      --bg-card: rgba(15, 23, 42, 0.65);
+      --bg-card-hover: rgba(30, 41, 59, 0.75);
+      
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-light: rgba(255, 255, 255, 0.15);
+      --border-glow: rgba(59, 130, 246, 0.4);
+
+      /* Primary Palette: Blue, White, Dark Gray, Accents */
+      --accent-blue: #3B82F6;
+      --accent-blue-light: #60A5FA;
+      --accent-blue-dark: #1D4ED8;
+      --accent-cyan: #06B6D4;
+      --accent-emerald: #10B981;
+      --accent-purple: #8B5CF6;
+
+      --text-heading: #F9FAFB;
+      --text-body: #E5E7EB;
+      --text-muted: #9CA3AF;
+      --text-dim: #6B7280;
+
+      --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+
+      --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+      --shadow-glow: 0 0 30px rgba(59, 130, 246, 0.25);
+      --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-xl: 28px;
+      --radius-full: 9999px;
+
+      --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* CSS Reset */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      color-scheme: dark;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-body);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Particle Canvas Background */
+    #particles-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.6;
+    }
+
+    /* Glowing Ambient Orbs */
+    .ambient-glow {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(120px);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.35;
+      animation: floatOrb 15s ease-in-out infinite alternate;
+    }
+    .orb-1 {
+      top: -100px;
+      left: -100px;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, var(--accent-blue) 0%, transparent 70%);
+    }
+    .orb-2 {
+      bottom: -150px;
+      right: -100px;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, var(--accent-purple) 0%, transparent 70%);
+      animation-delay: -7s;
+    }
+    .orb-3 {
+      top: 40%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 450px;
+      height: 450px;
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.2) 0%, transparent 70%);
+      animation-delay: -4s;
+    }
+
+    @keyframes floatOrb {
+      0% { transform: translateY(0) scale(1); }
+      100% { transform: translateY(40px) scale(1.1); }
+    }
+
+    /* Container Utility */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    /* Typography Utilities */
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-heading);
+      color: var(--text-heading);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+
+    .section-subtitle-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 1rem;
+      border-radius: var(--radius-full);
+      background: rgba(59, 130, 246, 0.1);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      color: var(--accent-blue-light);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      line-height: 1.2;
+      background: linear-gradient(135deg, #FFFFFF 0%, #9CA3AF 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .section-description {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin: 0.75rem auto 0 auto;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #60A5FA 0%, #3B82F6 50%, #8B5CF6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Glassmorphic Card Base */
+    .glass-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-glass);
+      transition: var(--transition-smooth);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .glass-card:hover {
+      border-color: var(--border-glow);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-glow);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      padding: 0.85rem 1.8rem;
+      border-radius: var(--radius-md);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      border: 1px solid transparent;
+      outline: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-blue-dark));
+      color: white;
+      box-shadow: 0 4px 20px rgba(59, 130, 246, 0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(59, 130, 246, 0.6);
+      background: linear-gradient(135deg, #60A5FA, var(--accent-blue));
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-heading);
+      border-color: var(--border-subtle);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--border-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-sm {
+      padding: 0.5rem 1rem;
+      font-size: 0.85rem;
+      border-radius: var(--radius-sm);
+    }
+
+    /* ==========================================================================
+       2. NAVIGATION HEADER & MULTILINGUAL SWITCHER
+       ========================================================================== */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: var(--transition-smooth);
+    }
+
+    header.scrolled {
+      background: rgba(8, 12, 20, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border-subtle);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 80px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none;
+    }
+
+    .nav-avatar-wrap {
+      position: relative;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      padding: 1px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-light);
+    }
+
+    .nav-avatar-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .nav-title-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .nav-name {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text-heading);
+    }
+
+    .nav-role {
+      font-size: 0.75rem;
+      color: var(--accent-blue-light);
+      font-weight: 500;
+      letter-spacing: 0.03em;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: var(--transition-smooth);
+      position: relative;
+      padding: 0.5rem 0;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--text-heading);
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-blue), var(--accent-cyan));
+      border-radius: 2px;
+      transition: var(--transition-smooth);
+    }
+
+    .nav-link:hover::after, .nav-link.active::after {
+      width: 100%;
+    }
+
+    .nav-right-group {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .nav-status {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.9rem;
+      border-radius: var(--radius-full);
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: var(--accent-emerald);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--accent-emerald);
+      box-shadow: 0 0 10px var(--accent-emerald);
+      animation: pulseDot 2s infinite;
+    }
+
+    @keyframes pulseDot {
+      0% { transform: scale(0.95); opacity: 0.8; }
+      50% { transform: scale(1.3); opacity: 1; }
+      100% { transform: scale(0.95); opacity: 0.8; }
+    }
+
+    /* Modern Language Switcher Pill */
+    .lang-switcher {
+      display: flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-full);
+      padding: 3px;
+      gap: 2px;
+      backdrop-filter: blur(10px);
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--radius-full);
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      outline: none;
+    }
+
+    .lang-btn:hover {
+      color: var(--text-heading);
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-blue-dark));
+      color: #FFFFFF;
+      box-shadow: 0 2px 10px rgba(59, 130, 246, 0.4);
+    }
+
+    /* Mobile Menu Toggle */
+    .mobile-nav-toggle {
+      display: none;
+      background: transparent;
+      border: none;
+      color: var(--text-heading);
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    /* ==========================================================================
+       3. HERO SECTION
+       ========================================================================== */
+    .hero-section {
+      min-height: 100vh;
+      padding: 140px 0 90px 0;
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.4rem 1.1rem;
+      border-radius: var(--radius-full);
+      background: rgba(59, 130, 246, 0.12);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      color: var(--accent-blue-light);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-title {
+      font-size: 3.5rem;
+      line-height: 1.1;
+      margin-bottom: 1.25rem;
+      font-weight: 800;
+    }
+
+    .typing-text-container {
+      display: block;
+      height: 1.3em;
+      color: var(--accent-blue-light);
+      font-family: var(--font-mono);
+      font-weight: 600;
+    }
+
+    .typing-cursor {
+      display: inline-block;
+      width: 3px;
+      height: 1em;
+      background-color: var(--accent-blue);
+      margin-left: 4px;
+      vertical-align: middle;
+      animation: blink 0.8s infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .hero-description {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      line-height: 1.8;
+      margin-bottom: 2.25rem;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1.25rem;
+      margin-bottom: 2.75rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-stats-quick {
+      display: flex;
+      gap: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .stat-quick-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stat-quick-val {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-heading);
+    }
+
+    .stat-quick-lbl {
+      font-size: 0.8rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Minimal & Professional Clean Profile Avatar Frame - Full Uncropped Photo Display */
+    .avatar-frame-clean {
+      position: relative;
+      width: 100%;
+      max-width: 350px;
+      border-radius: var(--radius-xl);
+      padding: 8px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-light);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+      margin: 0 auto;
+    }
+
+    .avatar-img-inner {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 16px;
+      object-fit: contain;
+    }
+
+    /* Floating Badges on Hero Avatar */
+    .hero-float-badge {
+      position: absolute;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      padding: 0.65rem 1.1rem;
+      border-radius: var(--radius-md);
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      color: var(--text-heading);
+      box-shadow: var(--shadow-glass);
+      animation: floatBadge 5s ease-in-out infinite;
+      z-index: 15;
+    }
+
+    .float-badge-1 {
+      top: -12px;
+      left: -15px;
+    }
+
+    .float-badge-2 {
+      bottom: -12px;
+      right: -15px;
+      animation-delay: -2.5s;
+    }
+
+    @keyframes floatBadge {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* ==========================================================================
+       4. ABOUT ME SECTION
+       ========================================================================== */
+    section {
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .about-card-main {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .about-lead-text {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: var(--text-body);
+      margin-bottom: 1.5rem;
+    }
+
+    .about-info-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.85rem;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .info-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-sm);
+      background: rgba(59, 130, 246, 0.15);
+      color: var(--accent-blue-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+
+    .info-content {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .info-label {
+      font-size: 0.75rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+    }
+
+    .info-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-heading);
+    }
+
+    .about-cards-sub {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .stat-metric-card {
+      text-align: center;
+      padding: 2rem 1.5rem;
+    }
+
+    .metric-number {
+      font-family: var(--font-heading);
+      font-size: 2.75rem;
+      font-weight: 800;
+      color: var(--accent-blue-light);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .metric-label {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* ==========================================================================
+       5. EDUCATION SECTION
+       ========================================================================== */
+    .education-card {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .education-icon-box {
+      width: 90px;
+      height: 90px;
+      border-radius: var(--radius-xl);
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(139, 92, 246, 0.2));
+      border: 1px solid var(--border-glow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      color: var(--accent-blue-light);
+      flex-shrink: 0;
+    }
+
+    .education-details h3 {
+      font-size: 1.6rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .education-field {
+      color: var(--accent-blue-light);
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .education-meta {
+      display: flex;
+      gap: 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-top: 0.75rem;
+    }
+
+    .meta-chip {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* ==========================================================================
+       6. SKILLS SECTION
+       ========================================================================== */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .skill-card {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .skill-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .skill-title-group {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .skill-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-md);
+      background: rgba(59, 130, 246, 0.12);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      color: var(--accent-blue-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+
+    .skill-name {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text-heading);
+    }
+
+    .skill-val {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--accent-blue-light);
+      font-size: 1rem;
+    }
+
+    .skill-bar-track {
+      width: 100%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-full);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .skill-bar-fill {
+      height: 100%;
+      border-radius: var(--radius-full);
+      background: linear-gradient(90deg, var(--accent-blue), var(--accent-cyan));
+      width: 0%;
+      transition: width 1.5s cubic-bezier(0.1, 0.5, 0.1, 1);
+    }
+
+    .skill-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       7. WORK EXPERIENCE SECTION (Vertical Timeline & Accordion)
+       ========================================================================== */
+    .timeline-wrapper {
+      max-width: 850px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .timeline-line {
+      position: absolute;
+      left: 28px;
+      top: 20px;
+      bottom: 20px;
+      width: 3px;
+      background: linear-gradient(180deg, var(--accent-blue) 0%, var(--accent-cyan) 50%, var(--accent-purple) 100%);
+      border-radius: 3px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 80px;
+      margin-bottom: 2.5rem;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-node {
+      position: absolute;
+      left: 10px;
+      top: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--bg-dark);
+      border: 2px solid var(--accent-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-blue-light);
+      font-size: 1rem;
+      box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+      z-index: 2;
+    }
+
+    .timeline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 0.75rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .timeline-role {
+      font-size: 1.3rem;
+      color: var(--text-heading);
+    }
+
+    .timeline-location-tag {
+      font-size: 0.85rem;
+      color: var(--accent-cyan);
+      font-weight: 600;
+      background: rgba(6, 182, 212, 0.1);
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(6, 182, 212, 0.25);
+    }
+
+    .timeline-company {
+      font-size: 1rem;
+      color: var(--accent-blue-light);
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .timeline-tasks {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .timeline-tasks li {
+      position: relative;
+      padding-left: 1.4rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .timeline-tasks li::before {
+      content: '▹';
+      position: absolute;
+      left: 0;
+      color: var(--accent-blue);
+      font-weight: bold;
+    }
+
+    /* Accordion Button for Previous Workplaces */
+    .accordion-toggle-btn {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.1rem 1.75rem;
+      color: var(--text-heading);
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: var(--transition-smooth);
+      outline: none;
+      margin-top: 1.5rem;
+    }
+
+    .accordion-toggle-btn:hover {
+      background: rgba(59, 130, 246, 0.12);
+      border-color: var(--border-glow);
+    }
+
+    .accordion-icon-arrow {
+      transition: transform 0.3s ease;
+      color: var(--accent-blue-light);
+    }
+
+    .accordion-toggle-btn.active .accordion-icon-arrow {
+      transform: rotate(180deg);
+    }
+
+    .accordion-content-panel {
+      display: none;
+      margin-top: 2rem;
+      position: relative;
+    }
+
+    .accordion-content-panel.open {
+      display: block;
+      animation: fadeInPanel 0.4s ease forwards;
+    }
+
+    @keyframes fadeInPanel {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==========================================================================
+       8. LANGUAGES SECTION
+       ========================================================================== */
+    .languages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .language-card {
+      text-align: left;
+    }
+
+    .language-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.75rem;
+    }
+
+    .language-title-box {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .flag-icon {
+      font-size: 1.5rem;
+    }
+
+    .language-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .language-level-badge {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-full);
+      background: rgba(59, 130, 246, 0.15);
+      color: var(--accent-blue-light);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+    }
+
+    /* ==========================================================================
+       9. CONTACT SECTION
+       ========================================================================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .contact-card-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(6, 182, 212, 0.15));
+      border: 1px solid var(--border-glow);
+      color: var(--accent-blue-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .contact-card-info h4 {
+      font-size: 0.85rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-card-info p {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-heading);
+    }
+
+    .contact-action-hint {
+      font-size: 0.8rem;
+      color: var(--accent-blue-light);
+      margin-top: 0.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    /* ==========================================================================
+       10. AI TWIN INTERACTIVE CHAT SECTION
+       ========================================================================== */
+    .chat-section {
+      background: linear-gradient(180deg, transparent 0%, rgba(59, 130, 246, 0.05) 50%, transparent 100%);
+    }
+
+    .chat-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 2rem;
+      align-items: stretch;
+    }
+
+    .chat-info-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .quick-questions-title {
+      font-size: 0.85rem;
+      color: var(--text-dim);
+      margin: 1.5rem 0 0.85rem 0;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .quick-chips {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .quick-chip-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-md);
+      color: var(--text-body);
+      text-align: left;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      outline: none;
+    }
+
+    .quick-chip-btn:hover {
+      background: rgba(59, 130, 246, 0.15);
+      border-color: rgba(59, 130, 246, 0.4);
+      transform: translateX(4px);
+      color: var(--text-heading);
+    }
+
+    .chat-container {
+      display: flex;
+      flex-direction: column;
+      height: 580px;
+      padding: 0;
+      overflow: hidden;
+      border: 1px solid var(--border-glow);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .chat-header {
+      padding: 1.1rem 1.5rem;
+      background: rgba(15, 23, 42, 0.9);
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .chat-avatar-info {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .chat-avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent-blue);
+    }
+
+    .chat-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-heading);
+    }
+
+    .chat-subtitle {
+      font-size: 0.78rem;
+      color: var(--accent-emerald);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .btn-clear-chat {
+      background: rgba(239, 68, 68, 0.12);
+      color: #F87171;
+      border: 1px solid rgba(239, 68, 68, 0.25);
+      padding: 0.35rem 0.8rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .btn-clear-chat:hover {
+      background: rgba(239, 68, 68, 0.25);
+    }
+
+    .chat-messages {
+      flex-grow: 1;
+      padding: 1.5rem;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      background: rgba(8, 12, 20, 0.5);
+    }
+
+    .message-row {
+      display: flex;
+      gap: 0.75rem;
+      max-width: 85%;
+    }
+
+    .message-row.user {
+      align-self: flex-end;
+      flex-direction: row-reverse;
+    }
+
+    .message-bubble {
+      padding: 0.9rem 1.25rem;
+      border-radius: 18px;
+      font-size: 0.92rem;
+      line-height: 1.5;
+      word-break: break-word;
+    }
+
+    .message-row.ai .message-bubble {
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-heading);
+      border-top-left-radius: 4px;
+    }
+
+    .message-row.user .message-bubble {
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-blue-dark));
+      color: white;
+      border-top-right-radius: 4px;
+      box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+    }
+
+    .message-row.error .message-bubble {
+      background: rgba(127, 29, 29, 0.4);
+      border: 1px solid rgba(239, 68, 68, 0.4);
+      color: #FECACA;
+      border-top-left-radius: 4px;
+    }
+
+    .typing-indicator {
+      display: none;
+      align-self: flex-start;
+      gap: 0.4rem;
+      padding: 0.75rem 1rem;
+      background: rgba(30, 41, 59, 0.6);
+      border-radius: 14px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .typing-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--accent-blue-light);
+      animation: typingBounce 1.4s infinite ease-in-out both;
+    }
+
+    .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+    .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+
+    @keyframes typingBounce {
+      0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+      40% { transform: scale(1.1); opacity: 1; }
+    }
+
+    .chat-input-form {
+      padding: 1rem 1.25rem;
+      background: rgba(15, 23, 42, 0.95);
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      gap: 0.75rem;
+    }
+
+    .chat-input {
+      flex-grow: 1;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 1.25rem;
+      color: var(--text-heading);
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      outline: none;
+      transition: var(--transition-smooth);
+    }
+
+    .chat-input:focus {
+      border-color: var(--accent-blue);
+      box-shadow: 0 0 15px rgba(59, 130, 246, 0.25);
+    }
+
+    .btn-send {
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+      color: white;
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 0 1.5rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .btn-send:hover {
+      transform: scale(1.03);
+      box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+    }
+
+    /* ==========================================================================
+       11. RESUME MODAL
+       ========================================================================== */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(8, 12, 20, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-glow);
+      border-radius: var(--radius-xl);
+      max-width: 800px;
+      width: 100%;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+      transform: scale(0.95);
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .modal-overlay.active .modal-card {
+      transform: scale(1);
+    }
+
+    .modal-header {
+      padding: 1.25rem 1.75rem;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-title {
+      font-size: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .modal-close-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: var(--text-muted);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      transition: var(--transition-smooth);
+    }
+
+    .modal-close-btn:hover {
+      background: rgba(239, 68, 68, 0.2);
+      color: #F87171;
+    }
+
+    .modal-body {
+      padding: 2rem 1.75rem;
+      overflow-y: auto;
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .resume-preview-box {
+      background: rgba(8, 12, 20, 0.6);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+    }
+
+    .modal-footer {
+      padding: 1.25rem 1.75rem;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: flex-end;
+      gap: 1rem;
+    }
+
+    /* ==========================================================================
+       12. FOOTER
+       ========================================================================== */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 3rem 0;
+      background: rgba(8, 12, 20, 0.95);
+      position: relative;
+      z-index: 10;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .footer-copy {
+      color: var(--text-dim);
+      font-size: 0.9rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: var(--transition-smooth);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-blue-light);
+    }
+
+    /* Toast Notification */
+    .toast-notification {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-glow);
+      color: var(--text-heading);
+      padding: 0.85rem 1.5rem;
+      border-radius: var(--radius-md);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      z-index: 3000;
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .toast-notification.active {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* ==========================================================================
+       13. RESPONSIVE MEDIA QUERIES
+       ========================================================================== */
+    @media (max-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .hero-stats-quick {
+        justify-content: center;
+      }
+
+      .hero-avatar-wrapper {
+        order: -1;
+        margin-bottom: 1.5rem;
+      }
+
+      .avatar-glow-ring {
+        width: 260px;
+        height: 260px;
+      }
+
+      .about-grid, .chat-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .about-cards-sub {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: 80px;
+        right: -100%;
+        width: 280px;
+        height: calc(100vh - 80px);
+        background: rgba(15, 23, 42, 0.98);
+        backdrop-filter: blur(20px);
+        border-left: 1px solid var(--border-subtle);
+        flex-direction: column;
+        padding: 2.5rem 1.5rem;
+        align-items: flex-start;
+        transition: right 0.3s ease;
+      }
+
+      .nav-menu.active {
+        right: 0;
+      }
+
+      .mobile-nav-toggle {
+        display: block;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero-title {
+        font-size: 2.5rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+
+      .education-card {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about-info-list {
+        grid-template-columns: 1fr;
+      }
+
+      .about-cards-sub {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        padding-left: 60px;
+      }
+
+      .timeline-node {
+        left: 0;
+      }
+
+      .timeline-line {
+        left: 18px;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .nav-status {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Animated Particle Canvas Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Ambient Glowing Color Orbs -->
+  <div class="ambient-glow orb-1"></div>
+  <div class="ambient-glow orb-2"></div>
+  <div class="ambient-glow orb-3"></div>
+
+  <!-- Toast Notification System -->
+  <div class="toast-notification" id="toastNotification">
+    <i class="fa-solid fa-circle-check" style="color: var(--accent-emerald); font-size: 1.2rem;"></i>
+    <span id="toastMessage">Nusxalandi!</span>
+  </div>
+
+  <!-- Header & Sticky Navigation Bar with Multilingual Switcher -->
+  <header id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo">
+        <div class="nav-avatar-wrap">
+          <img src="cv-image.jpg" alt="Mahmudjonov Fayzulloh" class="nav-avatar-img">
+        </div>
+        <div class="nav-title-group">
+          <span class="nav-name">Mahmudjonov Fayzulloh</span>
+          <span class="nav-role">IT Specialist & Prompt Engineer</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link" data-i18n="nav_about">Haqimda</a></li>
+        <li><a href="#education" class="nav-link" data-i18n="nav_education">Ta'lim</a></li>
+        <li><a href="#skills" class="nav-link" data-i18n="nav_skills">Ko'nikmalar</a></li>
+        <li><a href="#experience" class="nav-link" data-i18n="nav_experience">Tajriba</a></li>
+        <li><a href="#languages" class="nav-link" data-i18n="nav_languages">Tillar</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Aloqa</a></li>
+        <li><a href="#chat" class="nav-link" style="color: var(--accent-blue-light);"><i class="fa-solid fa-robot"></i> <span data-i18n="nav_ai_twin">AI Egizak</span></a></li>
+      </ul>
+
+      <div class="nav-right-group">
+        <!-- Modern Language Switcher Pill -->
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-btn active" data-lang="uz" onclick="setLanguage('uz')" title="O'zbekcha">
+            <span>🇺🇿</span> UZ
+          </button>
+          <button class="lang-btn" data-lang="tr" onclick="setLanguage('tr')" title="Türkçe">
+            <span>🇹🇷</span> TR
+          </button>
+        </div>
+
+        <div class="nav-status">
+          <span class="pulse-dot"></span>
+          <span data-i18n="nav_status">Loyiha va vakansiyalar uchun ochiq</span>
+        </div>
+
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">
+          <i class="fa-solid fa-bolt" style="color: #F59E0B;"></i>
+          <span data-i18n="hero_badge">⚡ Mening Raqamli Ish Maydonimga Xush Kelibsiz</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="hero_greeting">Salom, men</span> <br>
+          <span class="gradient-text">Mahmudjonov Fayzulloh</span>
+        </h1>
+
+        <div class="typing-text-container">
+          <span id="typingTarget"></span><span class="typing-cursor"></span>
+        </div>
+
+        <p class="hero-description" data-i18n="hero_desc">
+          Men Prompt Injenering, Linux, Windows tizimlari va AI texnologiyalariga ixtisoslashgan IT mutaxassisiman. Texnik muammolarni hal qilish, zamonaviy texnologiyalarni o'rganish va samarali AI yechimlarini yaratishdan mamnun bo'laman.
+        </p>
+
+        <div class="hero-actions">
+          <button onclick="openResumeModal()" class="btn btn-primary">
+            <i class="fa-solid fa-file-pdf"></i> <span data-i18n="hero_btn_resume">Rezyumeni Ko'rish</span>
+          </button>
+          <a href="#contact" class="btn btn-secondary">
+            <i class="fa-solid fa-paper-plane"></i> <span data-i18n="hero_btn_contact">Men Bilan Bog'lanish</span>
+          </a>
+        </div>
+
+        <div class="hero-stats-quick">
+          <div class="stat-quick-item">
+            <span class="stat-quick-val" data-i18n="hero_stat_1_val">Prompting</span>
+            <span class="stat-quick-lbl" data-i18n="hero_stat_1_lbl">Injenering Mutaxassisi</span>
+          </div>
+          <div class="stat-quick-item">
+            <span class="stat-quick-val" data-i18n="hero_stat_2_val">Linux / Win</span>
+            <span class="stat-quick-lbl" data-i18n="hero_stat_2_lbl">Tizim Administratsiyasi</span>
+          </div>
+          <div class="stat-quick-item">
+            <span class="stat-quick-val" data-i18n="hero_stat_3_val">Toshkent</span>
+            <span class="stat-quick-lbl" data-i18n="hero_stat_3_lbl">O'zbekiston</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Minimal & Professional Profile Avatar -->
+      <div class="hero-avatar-wrapper">
+        <div class="avatar-frame-clean">
+          <img src="cv-image.jpg" alt="Mahmudjonov Fayzulloh - Real Profile Photo" class="avatar-img-inner">
+        </div>
+
+        <div class="hero-float-badge float-badge-1">
+          <i class="fa-solid fa-brain" style="color: var(--accent-purple);"></i>
+          <span data-i18n="float_badge_1">Prompt Injenering</span>
+        </div>
+
+        <div class="hero-float-badge float-badge-2">
+          <i class="fa-solid fa-terminal" style="color: var(--accent-cyan);"></i>
+          <span data-i18n="float_badge_2">Linux & Win Administrator</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle-tag" data-i18n="about_tag">Shaxsiy Profil</div>
+        <h2 class="section-title" data-i18n="about_title">Men Haqimda</h2>
+        <p class="section-description" data-i18n="about_subtitle">Zamonaviy AI va tizim vositalari bilan texnik muammolarni hal qilishga bag'ishlangan IT mutaxassisi.</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Main Card: Objective -->
+        <div class="glass-card about-card-main">
+          <div>
+            <h3 style="font-size: 1.4rem; margin-bottom: 1rem; color: var(--accent-blue-light);">
+              <i class="fa-solid fa-bullseye" style="margin-right: 0.5rem;"></i> <span data-i18n="about_goal_title">Kasbiy Maqsad</span>
+            </h3>
+            <p class="about-lead-text" data-i18n="about_goal_desc">
+              Prompt Injenering va Tizim Administratsiyasi bo'yicha bilimlarimni amalda qo'llash, professional ravishda rivojlanish va mas'uliyatli IT loyihalarida qatnashish.
+            </p>
+          </div>
+
+          <div class="about-info-list">
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-cake-candles"></i></div>
+              <div class="info-content">
+                <span class="info-label" data-i18n="about_dob_label">Tug'ilgan sana</span>
+                <span class="info-value">10.04.2006 (<span id="userAgeDisplay">20</span> <span data-i18n="about_age_suffix">yosh</span>)</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="info-content">
+                <span class="info-label" data-i18n="about_loc_label">Joylashuv</span>
+                <span class="info-value" data-i18n="about_loc_value">Toshkent, O'zbekiston</span>
+              </div>
+            </div>
+
+            <div class="info-item" style="grid-column: span 2;">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-content">
+                <span class="info-label" data-i18n="about_phone_label">Telefon</span>
+                <span class="info-value">+998 99 838 81 80</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metric Sub Cards -->
+        <div class="about-cards-sub">
+          <div class="glass-card stat-metric-card">
+            <div class="metric-number" data-target="100">0%</div>
+            <div class="metric-label" data-i18n="about_metric_1_lbl">IT Sohasiga Sadoqat</div>
+          </div>
+
+          <div class="glass-card stat-metric-card">
+            <div class="metric-number">HAAD</div>
+            <div class="metric-label" data-i18n="about_metric_2_lbl">Prompt Eng. Sertifikati</div>
+          </div>
+
+          <div class="glass-card stat-metric-card">
+            <div class="metric-number">2+</div>
+            <div class="metric-label" data-i18n="about_metric_3_lbl">Operatsion Tizimlar Tajribasi</div>
+          </div>
+
+          <div class="glass-card stat-metric-card">
+            <div class="metric-number">3</div>
+            <div class="metric-label" data-i18n="about_metric_4_lbl">Biladigan Tillarim</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle-tag" data-i18n="edu_tag">Akademik Baza</div>
+        <h2 class="section-title" data-i18n="edu_title">Ta'lim</h2>
+        <p class="section-description" data-i18n="edu_subtitle">Maxsus texnik ta'lim va tayyorgarlik.</p>
+      </div>
+
+      <div class="glass-card education-card">
+        <div class="education-icon-box">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+        <div class="education-details">
+          <h3 data-i18n="edu_center">"HAAD" O'quv Markazi</h3>
+          <div class="education-field">
+            <i class="fa-solid fa-certificate"></i> <span data-i18n="edu_field">Yo'nalish: Prompt Injenering (Prompt Engineering)</span>
+          </div>
+          <p style="color: var(--text-muted);" data-i18n="edu_desc">
+            Sun'iy intellekt prompt arxitekturasi, katta til modellarini (LLM) optimallashtirish va zamonaviy IT tizimlari bo'yicha jadallashtirilgan amaliy ta'lim.
+          </p>
+
+          <div class="education-meta">
+            <div class="meta-chip">
+              <i class="fa-solid fa-location-dot" style="color: var(--accent-blue-light);"></i> <span data-i18n="edu_meta_loc">Toshkent shahri</span>
+            </div>
+            <div class="meta-chip">
+              <i class="fa-solid fa-laptop-code" style="color: var(--accent-cyan);"></i> <span data-i18n="edu_meta_field">IT Sohasi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle-tag" data-i18n="skills_tag">Asosiy Ko'nikmalar</div>
+        <h2 class="section-title" data-i18n="skills_title">Professional Ko'nikmalar</h2>
+        <p class="section-description" data-i18n="skills_subtitle">Texnik bilim va amaliy ko'nikmalar darajasi.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Skill 1 -->
+        <div class="glass-card skill-card">
+          <div class="skill-top">
+            <div class="skill-title-group">
+              <div class="skill-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <span class="skill-name" data-i18n="skill_pe_title">Prompt Engineering</span>
+            </div>
+            <span class="skill-val">95%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="95%"></div>
+          </div>
+          <p class="skill-desc" data-i18n="skill_pe_desc">Tizimli promptlar yozish, kontekstni boshqarish va LLM javoblari sifatini oshirish bo'yicha mutaxassis.</p>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="glass-card skill-card">
+          <div class="skill-top">
+            <div class="skill-title-group">
+              <div class="skill-icon"><i class="fa-brands fa-linux"></i></div>
+              <span class="skill-name" data-i18n="skill_linux_title">Linux</span>
+            </div>
+            <span class="skill-val">85%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="85%"></div>
+          </div>
+          <p class="skill-desc" data-i18n="skill_linux_desc">Operatsion tizim sozlamalari, administratsiya, bash skriptlar va tizim xavfsizligi.</p>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="glass-card skill-card">
+          <div class="skill-top">
+            <div class="skill-title-group">
+              <div class="skill-icon"><i class="fa-brands fa-windows"></i></div>
+              <span class="skill-name" data-i18n="skill_win_title">Windows</span>
+            </div>
+            <span class="skill-val">85%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="85%"></div>
+          </div>
+          <p class="skill-desc" data-i18n="skill_win_desc">Windows OT boshqaruvi, dasturiy muhitni sozlash va nosozliklarni diagnostika qilish.</p>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="glass-card skill-card">
+          <div class="skill-top">
+            <div class="skill-title-group">
+              <div class="skill-icon"><i class="fa-solid fa-robot"></i></div>
+              <span class="skill-name" data-i18n="skill_ai_title">AI Tools</span>
+            </div>
+            <span class="skill-val">90%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="90%"></div>
+          </div>
+          <p class="skill-desc" data-i18n="skill_ai_desc">Gemini, OpenAI API, Claude, Midjourney va generativ AI vositalari bilan amaliy tajriba.</p>
+        </div>
+
+        <!-- Skill 5 -->
+        <div class="glass-card skill-card">
+          <div class="skill-top">
+            <div class="skill-title-group">
+              <div class="skill-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+              <span class="skill-name" data-i18n="skill_ps_title">Problem Solving</span>
+            </div>
+            <span class="skill-val">95%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="95%"></div>
+          </div>
+          <p class="skill-desc" data-i18n="skill_ps_desc">Tahliliy fikrlash, tizim xatoliklarini diagnostika qilish va ishonchli yechimlar topish.</p>
+        </div>
+
+        <!-- Skill 6 -->
+        <div class="glass-card skill-card">
+          <div class="skill-top">
+            <div class="skill-title-group">
+              <div class="skill-icon"><i class="fa-solid fa-comments"></i></div>
+              <span class="skill-name" data-i18n="skill_comm_title">Communication</span>
+            </div>
+            <span class="skill-val">90%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="90%"></div>
+          </div>
+          <p class="skill-desc" data-i18n="skill_comm_desc">Samarali muloqot, mijozlarga xizmat ko'rsatish madaniyati va jamoaviy ishlash.</p>
+        </div>
+
+        <!-- Skill 7 -->
+        <div class="glass-card skill-card" style="grid-column: span 1;">
+          <div class="skill-top">
+            <div class="skill-title-group">
+              <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+              <span class="skill-name" data-i18n="skill_sys_title">System Administration</span>
+            </div>
+            <span class="skill-val">85%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="85%"></div>
+          </div>
+          <p class="skill-desc" data-i18n="skill_sys_desc">Qurilmalar va dasturlarni sozlash, kompyuter tarmog'i va foydalanuvchilar administratsiyasi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience Section -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle-tag" data-i18n="exp_tag">Mehnat Faoliyati</div>
+        <h2 class="section-title" data-i18n="exp_title">Ish Tajribasi & Ta'lim</h2>
+        <p class="section-description" data-i18n="exp_subtitle">Hozirgi o'quv faoliyatim hamda amaliy tajriba bosqichlari.</p>
+      </div>
+
+      <div class="timeline-wrapper">
+        <div class="timeline-line"></div>
+
+        <!-- Currently Active / Studying (Visible open by default) -->
+        <div class="timeline-item">
+          <div class="timeline-node" style="border-color: var(--accent-emerald); color: var(--accent-emerald); box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="glass-card" style="border-color: rgba(16, 185, 129, 0.3);">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role" data-i18n="exp_current_role">Prompt Injenering Mutaxassisi</h3>
+                <div class="timeline-company" data-i18n="exp_current_comp">"HAAD" O'quv Markazi</div>
+              </div>
+              <span class="timeline-location-tag" style="background: rgba(16, 185, 129, 0.12); color: var(--accent-emerald); border-color: rgba(16, 185, 129, 0.3);">
+                <i class="fa-solid fa-spinner fa-spin" style="margin-right: 0.3rem;"></i>
+                <span data-i18n="exp_current_status">Hozirda o'qimoqdaman / Hozirgi yo'nalish</span>
+              </span>
+            </div>
+
+            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;" data-i18n="exp_current_desc">
+              Generativ AI modellari, prompt optimallashtirish, tizim administratsiyasi va zamonaviy IT yechimlari bo'yicha amaliy o'quv hamda rivojlanish jarayoni.
+            </p>
+          </div>
+        </div>
+
+        <!-- Accordion Button for Previous Workplace Experience -->
+        <button class="accordion-toggle-btn" id="prevExpToggleBtn" onclick="togglePrevExperience()">
+          <span>
+            <i class="fa-solid fa-briefcase" style="margin-right: 0.6rem; color: var(--accent-blue-light);"></i>
+            <span data-i18n="exp_prev_btn">Oldin ishlagan joylarim</span>
+          </span>
+          <i class="fa-solid fa-chevron-down accordion-icon-arrow"></i>
+        </button>
+
+        <!-- Expandable Accordion Panel for Previous Jobs (Hidden by default, expands on click) -->
+        <div class="accordion-content-panel" id="prevExpPanel">
+          
+          <!-- Previous Experience 1: Bartender -->
+          <div class="timeline-item">
+            <div class="timeline-node"><i class="fa-solid fa-glass-water"></i></div>
+            <div class="glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-i18n="exp_1_title">Barmen</h3>
+                  <div class="timeline-company" data-i18n="exp_1_comp">Xizmat Ko'rsatish Sohasi</div>
+                </div>
+                <span class="timeline-location-tag"><i class="fa-solid fa-earth-americas"></i> <span data-i18n="exp_1_loc">Turkiya</span></span>
+              </div>
+
+              <ul class="timeline-tasks">
+                <li data-i18n="exp_1_t1">Mijozlarga yuqori darajada xizmat ko'rsatish va xizmat madaniyati standartlariga rioya qilish.</li>
+                <li data-i18n="exp_1_t2">Xalqaro muhitda samarali muloqot va shaxsiy munosabatlar o'rnatish.</li>
+                <li data-i18n="exp_1_t3">Yuqori bosim va stressli vaziyatlarda muammolarni tezkor hal qilish.</li>
+                <li data-i18n="exp_1_t4">Tig'iz vaqtlarda aniqlik va tezlik bilan jamoada ishlash.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Previous Experience 2: Factory Worker -->
+          <div class="timeline-item">
+            <div class="timeline-node"><i class="fa-solid fa-industry"></i></div>
+            <div class="glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role" data-i18n="exp_2_title">Factory Worker (Xodim / Ishchi)</h3>
+                  <div class="timeline-company" data-i18n="exp_2_comp">Yog' Ishlab Chiqarish Zavodi</div>
+                </div>
+                <span class="timeline-location-tag"><i class="fa-solid fa-gears"></i> <span data-i18n="exp_2_loc">Ishlab Chiqarish</span></span>
+              </div>
+
+              <ul class="timeline-tasks">
+                <li data-i18n="exp_2_t1">Sanoat ishlab chiqarish jarayonlarini boshqarish va nazorat qilish.</li>
+                <li data-i18n="exp_2_t2">Smena bo'linmalari o'rtasida faol jamoaviy hamkorlik.</li>
+                <li data-i18n="exp_2_t3">Yuqori shaxsiy mas'uliyat va qat'iy xavfsizlik qoidalariga rioya qilish.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Languages Section -->
+  <section id="languages">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle-tag" data-i18n="lang_tag">Muloqot</div>
+        <h2 class="section-title" data-i18n="lang_title">Tillar</h2>
+        <p class="section-description" data-i18n="lang_subtitle">Xalqaro hamkorlik uchun til ko'nikmalari.</p>
+      </div>
+
+      <div class="languages-grid">
+        <!-- Language 1 -->
+        <div class="glass-card language-card">
+          <div class="language-header">
+            <div class="language-title-box">
+              <span class="flag-icon">🇺🇿</span>
+              <span class="language-name" data-i18n="lang_uz">O'zbek tili</span>
+            </div>
+            <span class="language-level-badge" data-i18n="lang_uz_lvl">Ona tili</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="100%"></div>
+          </div>
+        </div>
+
+        <!-- Language 2 -->
+        <div class="glass-card language-card">
+          <div class="language-header">
+            <div class="language-title-box">
+              <span class="flag-icon">🇹🇷</span>
+              <span class="language-name" data-i18n="lang_tr">Turk tili</span>
+            </div>
+            <span class="language-level-badge" data-i18n="lang_tr_lvl">Yaxshi</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="80%"></div>
+          </div>
+        </div>
+
+        <!-- Language 3 -->
+        <div class="glass-card language-card">
+          <div class="language-header">
+            <div class="language-title-box">
+              <span class="flag-icon">🇷🇺</span>
+              <span class="language-name" data-i18n="lang_ru">Rus tili</span>
+            </div>
+            <span class="language-level-badge" data-i18n="lang_ru_lvl">Boshlang'ich</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="45%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle-tag" data-i18n="contact_tag">Bog'lanish</div>
+        <h2 class="section-title" data-i18n="contact_title">Aloqa</h2>
+        <p class="section-description" data-i18n="contact_subtitle">Hamkorlik va takliflar uchun men bilan bog'laning.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Phone Card -->
+        <a href="tel:+998998388180" class="glass-card contact-card">
+          <div class="contact-card-icon">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div class="contact-card-info">
+            <h4 data-i18n="contact_phone_lbl">Telefon Raqam</h4>
+            <p>+998 99 838 81 80</p>
+            <span class="contact-action-hint"><span data-i18n="contact_phone_hint">Qo'ng'iroq qilish uchun bosing</span> <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <!-- Location Card -->
+        <div class="glass-card contact-card">
+          <div class="contact-card-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div class="contact-card-info">
+            <h4 data-i18n="contact_loc_lbl">Manzil</h4>
+            <p data-i18n="contact_loc_val">Toshkent, O'zbekiston</p>
+            <span class="contact-action-hint" data-i18n="contact_loc_hint">Asosiy yashash joyim</span>
+          </div>
+        </div>
+
+        <!-- Copy Phone Quick Action Card -->
+        <div onclick="copyPhoneNumber()" class="glass-card contact-card" style="cursor: pointer;">
+          <div class="contact-card-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald);">
+            <i class="fa-solid fa-copy"></i>
+          </div>
+          <div class="contact-card-info">
+            <h4 data-i18n="contact_copy_lbl">Tezkor Amallar</h4>
+            <p data-i18n="contact_copy_val">Raqamdan Nusxa Olish</p>
+            <span class="contact-action-hint" style="color: var(--accent-emerald);" data-i18n="contact_copy_hint">Nusxalash uchun bosing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive AI Twin Section -->
+  <section id="chat" class="chat-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle-tag"><i class="fa-solid fa-robot"></i> <span data-i18n="chat_tag">⚡ Interaktiv AI Imkoniyati</span></div>
+        <h2 class="section-title" data-i18n="chat_title">AI Egizak Assistent</h2>
+        <p class="section-description" data-i18n="chat_subtitle">Mahmudjonov Fayzullohning ko'nikmalari, ta'limi va shaxsiy ma'lumotlari bo'yicha savol bering.</p>
+      </div>
+
+      <div class="chat-layout">
+        <!-- Left: Information & Suggested Prompts -->
+        <div class="glass-card chat-info-card">
+          <div>
+            <h3 style="font-size: 1.3rem; margin-bottom: 0.75rem; color: var(--accent-blue-light);">
+              <i class="fa-solid fa-circle-info"></i> <span data-i18n="chat_how_title">AI Egizak Qanday Ishlaydi?</span>
+            </h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.7;" data-i18n="chat_how_desc">
+              Ushbu AI Egizak Google Gemini AI platformasi yordamida Mahmudjonov Fayzullohning shaxsiy ma'lumotlari hamda rezyumesi asosida dasturlangan. U birinchi shaxs nomidan ("men") javob beradi.
+            </p>
+
+            <div style="margin-top: 1.25rem; padding: 1rem; background: rgba(59, 130, 246, 0.08); border: 1px solid rgba(59, 130, 246, 0.25); border-radius: var(--radius-md);">
+              <p style="font-size: 0.85rem; color: var(--accent-blue-light); font-weight: 500;">
+                <i class="fa-solid fa-shield-halved"></i> <strong data-i18n="chat_guard_text">Qat'iy Muloqot Qoidasi: Ish tajribasi va boshqa maxsus ma'lumotlar faqat aniq so'ralganda beriladi.</strong>
+              </p>
+            </div>
+
+            <div class="quick-questions-title" data-i18n="chat_quick_title">⚡ Tezkor Savollarni Sinab Ko'ring:</div>
+            <div class="quick-chips">
+              <button class="quick-chip-btn" onclick="askQuickQuestion(translations[currentLang].chat_q1)">
+                <span data-i18n="chat_q1">O'zingiz haqingizda ayting</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+              <button class="quick-chip-btn" onclick="askQuickQuestion(translations[currentLang].chat_q2)">
+                <span data-i18n="chat_q2">Qayerda ishlagansiz?</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+              <button class="quick-chip-btn" onclick="askQuickQuestion(translations[currentLang].chat_q3)">
+                <span data-i18n="chat_q3">Tug'ilgan kuningiz va yoshingiz nechida?</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+              <button class="quick-chip-btn" onclick="askQuickQuestion(translations[currentLang].chat_q4)">
+                <span data-i18n="chat_q4">Qayerda ta'lim olgansiz?</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Live Chat Box Window -->
+        <div class="glass-card chat-container">
+          <div class="chat-header">
+            <div class="chat-avatar-info">
+              <img src="cv-image.jpg" alt="AI Twin Avatar" class="chat-avatar">
+              <div>
+                <div class="chat-title" data-i18n="chat_ai_name">Fayzulloh (AI Egizak)</div>
+                <div class="chat-subtitle">
+                  <span class="pulse-dot"></span>
+                  <span data-i18n="chat_status">Online | Gemini AI Powered</span>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn-clear-chat" onclick="clearChat()"><i class="fa-solid fa-rotate-right"></i> <span data-i18n="chat_reset_btn">Tozalash</span></button>
+          </div>
+
+          <div class="chat-messages" id="chatMessages">
+            <div class="message-row ai">
+              <div class="message-bubble" id="chatInitialMsg" data-i18n="chat_welcome">
+                Salom! Men Fayzullohning AI Egizagisiman. Mening Prompt Injenering ko'nikmalarim, ta'limim va shaxsiy ma'lumotlarim bo'yicha o'zingizni qiziqtirgan savolni berishingiz mumkin! 🚀
+              </div>
+            </div>
+          </div>
+
+          <div class="typing-indicator" id="typingIndicator">
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+          </div>
+
+          <form class="chat-input-form" onsubmit="handleChatSubmit(event)">
+            <input 
+              type="text" 
+              id="chatInput" 
+              class="chat-input" 
+              placeholder="Savolingizni yozing... (masalan: O'zingiz haqingizda ayting)" 
+              data-i18n-placeholder="chat_placeholder"
+              autocomplete="off"
+              required
+            >
+            <button type="submit" class="btn-send" id="sendBtn"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Preview Glass Modal -->
+  <div class="modal-overlay" id="resumeModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title">
+          <i class="fa-solid fa-file-pdf" style="color: var(--accent-blue-light);"></i>
+          <span data-i18n="modal_title">Rezyume — Mahmudjonov Fayzulloh</span>
+        </div>
+        <button class="modal-close-btn" onclick="closeResumeModal()"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="modal-body">
+        <div class="resume-preview-box">
+          <div style="display: flex; gap: 1.5rem; align-items: center; margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border-subtle);">
+            <img src="cv-image.jpg" alt="Profile" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent-blue);">
+            <div>
+              <h2 style="font-size: 1.5rem; color: var(--text-heading);">Mahmudjonov Fayzulloh</h2>
+              <p style="color: var(--accent-blue-light); font-weight: 600;" data-i18n="modal_role">IT Mutaxassisi / Prompt Injener</p>
+              <p style="font-size: 0.85rem; color: var(--text-muted);"><i class="fa-solid fa-cake-candles"></i> 10.04.2006 (<span id="modalAgeCalc">20</span> <span data-i18n="about_age_suffix">yosh</span>) | <i class="fa-solid fa-location-dot"></i> <span data-i18n="modal_loc">Toshkent, O'zbekiston | 📞 +998 99 838 81 80</span></p>
+            </div>
+          </div>
+
+          <h4 style="color: var(--accent-blue-light); margin-bottom: 0.5rem; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;" data-i18n="modal_obj_title">Kasbiy Maqsad</h4>
+          <p style="margin-bottom: 1.5rem; color: var(--text-body);" data-i18n="modal_obj_desc">
+            Prompt Injenering va Tizim Administratsiyasi bo'yicha bilimlarimni amalda qo'llash, professional ravishda rivojlanish va mas'uliyatli IT loyihalarida qatnashish.
+          </p>
+
+          <h4 style="color: var(--accent-blue-light); margin-bottom: 0.5rem; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;" data-i18n="modal_edu_title">Ta'lim</h4>
+          <p style="margin-bottom: 1.5rem; color: var(--text-body);" data-i18n="modal_edu_desc">
+            "HAAD" O'quv Markazi — Prompt Injenering (Toshkent, O'zbekiston)
+          </p>
+
+          <h4 style="color: var(--accent-blue-light); margin-bottom: 0.5rem; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;" data-i18n="modal_skills_title">Professional Ko'nikmalar</h4>
+          <p style="margin-bottom: 1.5rem; color: var(--text-body);" data-i18n="modal_skills_desc">
+            Prompt Injenering, Linux Administratsiyasi, Windows Tizimlari, AI Vositalari, Muammolarni Hal Qilish, Muloqot, Tizim Administratsiyasi.
+          </p>
+
+          <h4 style="color: var(--accent-blue-light); margin-bottom: 0.5rem; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;" data-i18n="modal_exp_title">Ish Tajribasi</h4>
+          <p style="color: var(--text-body);" data-i18n="modal_exp_1">• Barmen (Turkiya) — Mijozlarga xizmat ko'rsatish, muloqot, muammolarni hal qilish, bosim ostida ishlash.</p>
+          <p style="color: var(--text-body);" data-i18n="modal_exp_2">• Factory Worker (Yog' ishlab chiqarish zavodi) — Ishlab chiqarish jarayonlari, jamoaviy ishlash, mas'uliyat.</p>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button onclick="closeResumeModal()" class="btn btn-secondary btn-sm" data-i18n="modal_btn_close">Yopish</button>
+        <button onclick="window.print()" class="btn btn-primary btn-sm"><i class="fa-solid fa-print"></i> <span data-i18n="modal_btn_print">Chop Etish / Saqlash</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <div class="nav-avatar-wrap" style="width: 32px; height: 32px;">
+          <img src="cv-image.jpg" alt="Avatar" class="nav-avatar-img">
+        </div>
+        <span style="font-weight: 700; color: var(--text-heading);">Mahmudjonov Fayzulloh</span>
+      </div>
+
+      <div class="footer-copy" data-i18n="footer_copy">
+        © 2026 Mahmudjonov Fayzulloh. Zamonaviy web texnologiyalari bilan yaratilgan.
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#about" data-i18n="nav_about">Haqimda</a></li>
+        <li><a href="#skills" data-i18n="nav_skills">Ko'nikmalar</a></li>
+        <li><a href="#experience" data-i18n="nav_experience">Tajriba</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Aloqa</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       JAVASCRIPT APPLICATION LOGIC & MULTILINGUAL SYSTEM
+       ========================================================================== -->
+  <script>
+    /* --------------------------------------------------------------------------
+       0. DYNAMIC AGE CALCULATION (Birthdate: 10.04.2006)
+       -------------------------------------------------------------------------- */
+    function getCalculatedAge(birthDateString = '2006-04-10') {
+      const today = new Date();
+      const birthDate = new Date(birthDateString);
+      let age = today.getFullYear() - birthDate.getFullYear();
+      const monthDiff = today.getMonth() - birthDate.getMonth();
+      if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDate.getDate())) {
+        age--;
+      }
+      return age;
+    }
+
+    const calculatedUserAge = getCalculatedAge('2006-04-10');
+
+    /* --------------------------------------------------------------------------
+       1. MULTILINGUAL TRANSLATION DICTIONARY (UZ & TR)
+       -------------------------------------------------------------------------- */
+    const translations = {
+      uz: {
+        nav_about: "Haqimda",
+        nav_education: "Ta'lim",
+        nav_skills: "Ko'nikmalar",
+        nav_experience: "Tajriba",
+        nav_languages: "Tillar",
+        nav_contact: "Aloqa",
+        nav_ai_twin: "AI Egizak",
+        nav_status: "Loyiha va vakansiyalar uchun ochiq",
+
+        hero_badge: "⚡ Mening Raqamli Ish Maydonimga Xush Kelibsiz",
+        hero_greeting: "Salom, men",
+        hero_desc: "Men Prompt Injenering, Linux, Windows tizimlari va AI texnologiyalariga ixtisoslashgan IT mutaxassisiman. Texnik muammolarni hal qilish, zamonaviy texnologiyalarni o'rganish va samarali AI yechimlarini yaratishdan mamnun bo'laman.",
+        hero_btn_resume: "Rezyumeni Ko'rish",
+        hero_btn_contact: "Men Bilan Bog'lanish",
+        hero_stat_1_val: "Prompting",
+        hero_stat_1_lbl: "Injenering Mutaxassisi",
+        hero_stat_2_val: "Linux / Win",
+        hero_stat_2_lbl: "Tizim Administratsiyasi",
+        hero_stat_3_val: "Toshkent",
+        hero_stat_3_lbl: "O'zbekiston",
+        float_badge_1: "Prompt Injenering",
+        float_badge_2: "Linux & Win Administrator",
+
+        about_tag: "Shaxsiy Profil",
+        about_title: "Men Haqimda",
+        about_subtitle: "Zamonaviy AI va tizim vositalari bilan texnik muammolarni hal qilishga bag'ishlangan IT mutaxassisi.",
+        about_goal_title: "Kasbiy Maqsad",
+        about_goal_desc: "Prompt Injenering va Tizim Administratsiyasi bo'yicha bilimlarimni amalda qo'llash, professional ravishda rivojlanish va mas'uliyatli IT loyihalarida qatnashish.",
+        about_dob_label: "Tug'ilgan sana",
+        about_age_suffix: "yosh",
+        about_loc_label: "Joylashuv",
+        about_loc_value: "Toshkent, O'zbekiston",
+        about_phone_label: "Telefon",
+        about_metric_1_lbl: "IT Sohasiga Sadoqat",
+        about_metric_2_lbl: "Prompt Eng. Sertifikati",
+        about_metric_3_lbl: "Operatsion Tizimlar Tajribasi",
+        about_metric_4_lbl: "Biladigan Tillarim",
+
+        edu_tag: "Akademik Baza",
+        edu_title: "Ta'lim",
+        edu_subtitle: "Maxsus texnik ta'lim va tayyorgarlik.",
+        edu_center: "\"HAAD\" O'quv Markazi",
+        edu_field: "Yo'nalish: Prompt Injenering (Prompt Engineering)",
+        edu_desc: "Sun'iy intellekt prompt arxitekturasi, katta til modellarini (LLM) optimallashtirish va zamonaviy IT tizimlari bo'yicha jadallashtirilgan amaliy ta'lim.",
+        edu_meta_loc: "Toshkent shahri",
+        edu_meta_field: "IT Sohasi",
+
+        skills_tag: "Asosiy Ko'nikmalar",
+        skills_title: "Professional Ko'nikmalar",
+        skills_subtitle: "Texnik bilim va amaliy ko'nikmalar darajasi.",
+        skill_pe_title: "Prompt Engineering",
+        skill_pe_desc: "Tizimli promptlar yozish, kontekstni boshqarish va LLM javoblari sifatini oshirish bo'yicha mutaxassis.",
+        skill_linux_title: "Linux",
+        skill_linux_desc: "Operatsion tizim sozlamalari, administratsiya, bash skriptlar va tizim xavfsizligi.",
+        skill_win_title: "Windows",
+        skill_win_desc: "Windows OT boshqaruvi, dasturiy muhitni sozlash va nosozliklarni diagnostika qilish.",
+        skill_ai_title: "AI Tools",
+        skill_ai_desc: "Gemini, OpenAI API, Claude, Midjourney va generativ AI vositalari bilan amaliy tajriba.",
+        skill_ps_title: "Problem Solving",
+        skill_ps_desc: "Tahliliy fikrlash, tizim xatoliklarini diagnostika qilish va ishonchli yechimlar topish.",
+        skill_comm_title: "Communication",
+        skill_comm_desc: "Samarali muloqot, mijozlarga xizmat ko'rsatish madaniyati va jamoaviy ishlash.",
+        skill_sys_title: "System Administration",
+        skill_sys_desc: "Qurilmalar va dasturlarni sozlash, kompyuter tarmog'i va foydalanuvchilar administratsiyasi.",
+
+        exp_tag: "Mehnat Faoliyati",
+        exp_title: "Ish Tajribasi & Ta'lim",
+        exp_subtitle: "Hozirgi o'quv faoliyatim hamda amaliy tajriba bosqichlari.",
+        exp_current_status: "Hozirda o'qimoqdaman / Hozirgi yo'nalish",
+        exp_current_role: "Prompt Injenering Mutaxassisi",
+        exp_current_comp: "\"HAAD\" O'quv Markazi",
+        exp_current_desc: "Generativ AI modellari, prompt optimallashtirish, tizim administratsiyasi va zamonaviy IT yechimlari bo'yicha amaliy o'quv hamda rivojlanish jarayoni.",
+        exp_prev_btn: "Oldin ishlagan joylarim",
+        exp_1_title: "Barmen",
+        exp_1_comp: "Xizmat Ko'rsatish Sohasi",
+        exp_1_loc: "Turkiya",
+        exp_1_t1: "Mijozlarga yuqori darajada xizmat ko'rsatish va xizmat madaniyati standartlariga rioya qilish.",
+        exp_1_t2: "Xalqaro muhitda samarali muloqot va shaxsiy munosabatlar o'rnatish.",
+        exp_1_t3: "Yuqori bosim va stressli vaziyatlarda muammolarni tezkor hal qilish.",
+        exp_1_t4: "Tig'iz vaqtlarda aniqlik va tezlik bilan jamoada ishlash.",
+        exp_2_title: "Factory Worker (Xodim / Ishchi)",
+        exp_2_comp: "Yog' Ishlab Chiqarish Zavodi",
+        exp_2_loc: "Ishlab Chiqarish",
+        exp_2_t1: "Sanoat ishlab chiqarish jarayonlarini boshqarish va nazorat qilish.",
+        exp_2_t2: "Smena bo'linmalari o'rtasida faol jamoaviy hamkorlik.",
+        exp_2_t3: "Yuqori shaxsiy mas'uliyat va qat'iy xavfsizlik qoidalariga rioya qilish.",
+
+        lang_tag: "Muloqot",
+        lang_title: "Tillar",
+        lang_subtitle: "Xalqaro hamkorlik uchun til ko'nikmalari.",
+        lang_uz: "O'zbek tili",
+        lang_uz_lvl: "Ona tili",
+        lang_tr: "Turk tili",
+        lang_tr_lvl: "Yaxshi",
+        lang_ru: "Rus tili",
+        lang_ru_lvl: "Boshlang'ich",
+
+        contact_tag: "Bog'lanish",
+        contact_title: "Aloqa",
+        contact_subtitle: "Hamkorlik va takliflar uchun men bilan bog'laning.",
+        contact_phone_lbl: "Telefon Raqam",
+        contact_phone_hint: "Qo'ng'iroq qilish uchun bosing",
+        contact_loc_lbl: "Manzil",
+        contact_loc_val: "Toshkent, O'zbekiston",
+        contact_loc_hint: "Asosiy yashash joyim",
+        contact_copy_lbl: "Tezkor Amallar",
+        contact_copy_val: "Raqamdan Nusxa Olish",
+        contact_copy_hint: "Nusxalash uchun bosing",
+
+        chat_tag: "⚡ Interaktiv AI Imkoniyati",
+        chat_title: "AI Egizak Assistent",
+        chat_subtitle: "Mahmudjonov Fayzullohning ko'nikmalari, ta'limi va shaxsiy ma'lumotlari bo'yicha savol bering.",
+        chat_how_title: "AI Egizak Qanday Ishlaydi?",
+        chat_how_desc: "Ushbu AI Egizak Google Gemini AI platformasi yordamida Mahmudjonov Fayzullohning shaxsiy ma'lumotlari hamda rezyumesi asosida dasturlangan. U birinchi shaxs nomidan (\"men\") javob beradi.",
+        chat_guard_text: "Qat'iy Muloqot Qoidasi: Ish tajribasi va boshqa maxsus ma'lumotlar faqat aniq so'ralganda beriladi.",
+        chat_quick_title: "⚡ Tezkor Savollarni Sinab Ko'ring:",
+        chat_q1: "O'zingiz haqingizda ayting",
+        chat_q2: "Qayerda ishlagansiz?",
+        chat_q3: "Tug'ilgan kuningiz va yoshingiz nechida?",
+        chat_q4: "Qayerda ta'lim olgansiz?",
+        chat_ai_name: "Fayzulloh (AI Egizak)",
+        chat_status: "Online | Gemini AI Powered",
+        chat_reset_btn: "Tozalash",
+        chat_welcome: "Salom! Men Fayzullohning AI Egizagisiman. Mening Prompt Injenering ko'nikmalarim, ta'limim va shaxsiy ma'lumotlarim bo'yicha o'zingizni qiziqtirgan savolni berishingiz mumkin! 🚀",
+        chat_placeholder: "Savolingizni yozing... (masalan: O'zingiz haqingizda ayting)",
+        chat_reset_msg: "Suhbat tozalandi. Mahmudjonov Fayzulloh haqida yangi savol berishingiz mumkin! 😊",
+
+        modal_title: "Rezyume — Mahmudjonov Fayzulloh",
+        modal_role: "IT Mutaxassisi / Prompt Injener",
+        modal_loc: "Toshkent, O'zbekiston | 📞 +998 99 838 81 80",
+        modal_obj_title: "Kasbiy Maqsad",
+        modal_obj_desc: "Prompt Injenering va Tizim Administratsiyasi bo'yicha bilimlarimni amalda qo'llash, professional ravishda rivojlanish va mas'uliyatli IT loyihalarida qatnashish.",
+        modal_edu_title: "Ta'lim",
+        modal_edu_desc: "\"HAAD\" O'quv Markazi — Prompt Injenering (Toshkent, O'zbekiston)",
+        modal_skills_title: "Professional Ko'nikmalar",
+        modal_skills_desc: "Prompt Injenering, Linux Administratsiyasi, Windows Tizimlari, AI Vositalari, Muammolarni Hal Qilish, Muloqot, Tizim Administratsiyasi.",
+        modal_exp_title: "Ish Tajribasi",
+        modal_exp_1: "• Barmen (Turkiya) — Mijozlarga xizmat ko'rsatish, muloqot, muammolarni hal qilish, bosim ostida ishlash.",
+        modal_exp_2: "• Factory Worker (Yog' ishlab chiqarish zavodi) — Ishlab chiqarish jarayonlari, jamoaviy ishlash, mas'uliyat.",
+        modal_btn_close: "Yopish",
+        modal_btn_print: "Chop Etish / Saqlash",
+
+        footer_copy: "© 2026 Mahmudjonov Fayzulloh. Zamonaviy web texnologiyalari bilan yaratilgan.",
+        toast_phone_copied: "Telefon raqami (+998 99 838 81 80) buferga nusxalandi!"
+      },
+      tr: {
+        nav_about: "Hakkımda",
+        nav_education: "Eğitim",
+        nav_skills: "Yetenekler",
+        nav_experience: "Deneyim",
+        nav_languages: "Diller",
+        nav_contact: "İletişim",
+        nav_ai_twin: "Yapay Zeka İkizi",
+        nav_status: "Projelere Açık",
+
+        hero_badge: "⚡ Dijital Çalışma Alanıma Hoş Geldiniz",
+        hero_greeting: "Merhaba, ben",
+        hero_desc: "Prompt Mühendisliği, Linux, Windows sistemleri ve yapay zeka teknolojilerine odaklanmış bir BT Uzmanıyım. Teknik sorunları çözmeyi, modern teknolojileri öğrenmeyi ve etkili yapay zeka çözümleri geliştirmeyi seviyorum.",
+        hero_btn_resume: "Özgeçmişi Görüntüle",
+        hero_btn_contact: "Bana Ulaşın",
+        hero_stat_1_val: "Prompting",
+        hero_stat_1_lbl: "Mühendisliği Uzmanı",
+        hero_stat_2_val: "Linux / Win",
+        hero_stat_2_lbl: "Sistem Yönetimi",
+        hero_stat_3_val: "Taşkent",
+        hero_stat_3_lbl: "Özbekistan",
+        float_badge_1: "Prompt Mühendisliği",
+        float_badge_2: "Linux & Win Yöneticisi",
+
+        about_tag: "Kişisel Profil",
+        about_title: "Hakkımda",
+        about_subtitle: "Modern yapay zeka ve sistem araçlarıyla teknik zorlukları çözmeye kendini adamış BT Uzmanı.",
+        about_goal_title: "Kariyer Hedefi",
+        about_goal_desc: "Prompt Mühendisliği ve Sistem Yönetimi alanındaki bilgilerimi uygulamak, mesleki olarak sürekli gelişmek ve sorumluluk gerektiren BT projelerine katkıda bulunmak.",
+        about_dob_label: "Doğum Tarihi",
+        about_age_suffix: "yaşında",
+        about_loc_label: "Konum",
+        about_loc_value: "Taşkent, Özbekistan",
+        about_phone_label: "Telefon",
+        about_metric_1_lbl: "BT Mükemmelliğine Adanmışlık",
+        about_metric_2_lbl: "Prompt Müh. Sertifikası",
+        about_metric_3_lbl: "İşletim Sistemi Uzmanlığı",
+        about_metric_4_lbl: "Bildiğim Diller",
+
+        edu_tag: "Akademik Geçmiş",
+        edu_title: "Eğitim",
+        edu_subtitle: "Uzmanlaşmış teknik eğitim ve kurslar.",
+        edu_center: "\"HAAD\" Eğitim Merkezi",
+        edu_field: "Alan: Prompt Mühendisliği (Prompt Engineering)",
+        edu_desc: "Yapay zeka prompt mimarisi, büyük dil modelleri (LLM) optimizasyonu ve modern sistem teknolojileri üzerine yoğunlaştırılmış pratik eğitim.",
+        edu_meta_loc: "Taşkent şehri",
+        edu_meta_field: "BT Alanı",
+
+        skills_tag: "Temel Yetkinlikler",
+        skills_title: "Mesleki Yetenekler",
+        skills_subtitle: "Teknik yeterlilik ve beceri seti seviyesi.",
+        skill_pe_title: "Prompt Engineering",
+        skill_pe_desc: "Hassas sistem promptları yazma, bağlam yönetimi ve LLM çıktı kalitesini optimize etme uzmanlığı.",
+        skill_linux_title: "Linux",
+        skill_linux_desc: "İşletim sistemi yönetimi, bash komutları ve sistem güvenliği yönetimi.",
+        skill_win_title: "Windows",
+        skill_win_desc: "Windows İŞ yönetimi, çevre yapılandırması, yazılım kurulumu ve arıza teşhisi.",
+        skill_ai_title: "Yapay Zeka Araçları",
+        skill_ai_desc: "Gemini, OpenAI API'leri, Claude, Midjourney ve üretken yapay zeka araçları deneyimi.",
+        skill_ps_title: "Sorun Çözme",
+        skill_ps_desc: "Güçlü analitik düşünme, sistem hatalarını teşhis etme ve güvenilir teknik çözümler üretme.",
+        skill_comm_title: "İletişim",
+        skill_comm_desc: "Etkili kişilerarası iletişim, müşteri hizmetleri kültürü ve işbirlikçi takım çalışması.",
+        skill_sys_title: "Sistem Yönetimi",
+        skill_sys_desc: "Donanım/yazılım kurulumu, iş istasyonu bakımı ve kullanıcı erişim yönetimi.",
+
+        exp_tag: "Kariyer Yolculuğu",
+        exp_title: "İş Deneyimi & Eğitim",
+        exp_subtitle: "Halen devam eden öğrenim ve pratik deneyim aşamalarım.",
+        exp_current_status: "Halen Okuyor / Güncel Alan",
+        exp_current_role: "Prompt Mühendisliği Uzmanı",
+        exp_current_comp: "\"HAAD\" Eğitim Merkezi",
+        exp_current_desc: "Üretken yapay zeka modelleri, prompt optimizasyonu, sistem yönetimi ve modern BT çözümleri üzerine pratik eğitim.",
+        exp_prev_btn: "Önceki Çalıştığım Yerler",
+        exp_1_title: "Barmen",
+        exp_1_comp: "Hizmet Sektörü",
+        exp_1_loc: "Türkiye",
+        exp_1_t1: "Mükemmel müşteri hizmeti sunma ve yüksek hizmet kültürü standartlarını koruma.",
+        exp_1_t2: "Uluslararası ortamlarda etkili kişilerarası iletişim.",
+        exp_1_t3: "Yüksek baskı ve stresli durumlarda hızlı sorun çözme.",
+        exp_1_t4: "Yoğun çalışma saatlerinde hız ve hassasiyetle çalışabilme.",
+        exp_2_title: "Fabrika İşçisi",
+        exp_2_comp: "Yağ Üretim Fabrikası",
+        exp_2_loc: "Üretim",
+        exp_2_t1: "Endüstriyel üretim süreçlerini yönetme ve izleme.",
+        exp_2_t2: "Vardiya departmanları arasında aktif takım çalışması.",
+        exp_2_t3: "Yüksek kişisel sorumluluk ve katı güvenlik standartlarına uyum.",
+
+        lang_tag: "İletişim",
+        lang_title: "Diller",
+        lang_subtitle: "Uluslararası işbirliği için dil becerileri.",
+        lang_uz: "Özbekçe",
+        lang_uz_lvl: "Ana Dili",
+        lang_tr: "Türkçe",
+        lang_tr_lvl: "İyi",
+        lang_ru: "Rusça",
+        lang_ru_lvl: "Temel",
+
+        contact_tag: "İletişim",
+        contact_title: "İletişim",
+        contact_subtitle: "İşbirliği veya sorularınız için benimle iletişime geçin.",
+        contact_phone_lbl: "Telefon Numarası",
+        contact_phone_hint: "Aramak için tıklayın",
+        contact_loc_lbl: "Konum",
+        contact_loc_val: "Taşkent, Özbekistan",
+        contact_loc_hint: "Ana Yerleşim",
+        contact_copy_lbl: "Hızlı İşlem",
+        contact_copy_val: "Numarayı Kopyala",
+        contact_copy_hint: "Panoya kopyalamak için tıklayın",
+
+        chat_tag: "⚡ İnteraktif Yapay Zeka Özelliği",
+        chat_title: "Yapay Zeka İkiz Asistanı",
+        chat_subtitle: "Mahmudjonov Fayzulloh'un yetenekleri, eğitimi ve kişisel bilgileri hakkında sorular sorun.",
+        chat_how_title: "Yapay Zeka İkizi Nasıl Çalışır?",
+        chat_how_desc: "Bu Yapay Zeka İkizi, Google Gemini platformu kullanılarak Mahmudjonov Fayzulloh'un kişisel bilgileri ve özgeçmişine göre programlanmıştır. Doğrudan birinci tekil şahıs (\"ben\") olarak yanıt verir.",
+        chat_guard_text: "Katı İletişim Kuralı: İş deneyimi ve diğer özel bilgiler yalnızca açıkça sorulduğunda verilir.",
+        chat_quick_title: "⚡ Hızlı Soruları Deneyin:",
+        chat_q1: "Kendinizden bahsedin",
+        chat_q2: "Nerede çalıştınız?",
+        chat_q3: "Doğum tarihiniz ve yaşınız kaç?",
+        chat_q4: "Nerede eğitim aldınız?",
+        chat_ai_name: "Fayzulloh (Yapay Zeka İkizi)",
+        chat_status: "Çevrimiçi | Gemini Yapay Zeka Destekli",
+        chat_reset_btn: "Sıfırla",
+        chat_welcome: "Merhaba! Ben Fayzulloh'un Yapay Zeka İkiziyim. Prompt Mühendisliği becerilerim, eğitimim ve kişisel bilgilerim hakkında bana istediğiniz soruyu sorabilirsiniz! 🚀",
+        chat_placeholder: "Bir soru sorun... (örneğin: Kendinizden bahsedin)",
+        chat_reset_msg: "Sohbet sıfırlandı. Mahmudjonov Fayzulloh hakkında başka bir soru sorabilirsiniz! 😊",
+
+        modal_title: "Özgeçmiş — Mahmudjonov Fayzulloh",
+        modal_role: "BT Uzmanı / Prompt Mühendisi",
+        modal_loc: "Taşkent, Özbekistan | 📞 +998 99 838 81 80",
+        modal_obj_title: "Kariyer Hedefi",
+        modal_obj_desc: "Prompt Mühendisliği ve Sistem Yönetimi alanındaki bilgilerimi uygulamak, mesleki olarak sürekli gelişmek ve sorumluluk gerektiren BT projelerine katkıda bulunmak.",
+        modal_edu_title: "Eğitim",
+        modal_edu_desc: "\"HAAD\" Eğitim Merkezi — Prompt Mühendisliği (Taşkent, Özbekistan)",
+        modal_skills_title: "Mesleki Yetenekler",
+        modal_skills_desc: "Prompt Mühendisliği, Linux Yönetimi, Windows Sistemleri, Yapay Zeka Araçları, Sorun Çözme, İletişim, Sistem Yönetimi.",
+        modal_exp_title: "İş Deneyimi",
+        modal_exp_1: "• Barmen (Türkiye) — Müşteri hizmetleri, iletişim, sorun çözme, baskı altında çalışma.",
+        modal_exp_2: "• Fabrika İşçisi (Yağ Üretim Fabrikası) — Üretim süreçleri, takım çalışması, sorumluluk.",
+        modal_btn_close: "Kapat",
+        modal_btn_print: "Yazdır / Kaydet",
+
+        footer_copy: "© 2026 Mahmudjonov Fayzulloh. Modern web teknolojileri ile geliştirilmiştir.",
+        toast_phone_copied: "Telefon numarası (+998 99 838 81 80) panoya kopyalandı!"
+      }
+    };
+
+    /* Current selected language state (Default: Uzbek 'uz') */
+    let currentLang = localStorage.getItem('portfolio_lang') || 'uz';
+    if (!translations[currentLang]) currentLang = 'uz';
+
+    function setLanguage(lang) {
+      if (!translations[lang]) return;
+      currentLang = lang;
+      localStorage.setItem('portfolio_lang', lang);
+      document.documentElement.lang = lang;
+
+      // Update Language Switcher UI Buttons
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+      });
+
+      // Translate all [data-i18n] text elements
+      document.querySelectorAll('[data-i18n]').forEach(elem => {
+        const key = elem.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          elem.textContent = translations[lang][key];
+        }
+      });
+
+      // Translate all [data-i18n-placeholder] input placeholders
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(elem => {
+        const key = elem.getAttribute('data-i18n-placeholder');
+        if (translations[lang][key]) {
+          elem.placeholder = translations[lang][key];
+        }
+      });
+
+      // Update dynamic age display element
+      const userAgeDisplay = document.getElementById('userAgeDisplay');
+      if (userAgeDisplay) userAgeDisplay.textContent = calculatedUserAge;
+      const modalAgeCalc = document.getElementById('modalAgeCalc');
+      if (modalAgeCalc) modalAgeCalc.textContent = calculatedUserAge;
+
+      // Re-initialize typing animation with localized phrases
+      updateTypingPhrases();
+
+      // Update AI Twin Chat initial message if un-chatted
+      const chatMessagesElem = document.getElementById('chatMessages');
+      if (chatMessagesElem && chatMessagesElem.children.length === 1) {
+        const initialMsgElem = document.getElementById('chatInitialMsg');
+        if (initialMsgElem) {
+          initialMsgElem.textContent = translations[lang].chat_welcome;
+        }
+      }
+    }
+
+    /* --------------------------------------------------------------------------
+       2. PARTICLE CANVAS ENGINE
+       -------------------------------------------------------------------------- */
+    const canvas = document.getElementById('particles-canvas');
+    const ctx = canvas.getContext('2d');
+    let particlesArray = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    class Particle {
+      constructor() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.size = Math.random() * 2 + 0.5;
+        this.speedX = (Math.random() - 0.5) * 0.4;
+        this.speedY = (Math.random() - 0.5) * 0.4;
+        this.color = Math.random() > 0.5 ? 'rgba(59, 130, 246, ' : 'rgba(6, 182, 212, ';
+        this.opacity = Math.random() * 0.5 + 0.2;
+      }
+      update() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+
+        if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+        if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+      }
+      draw() {
+        ctx.fillStyle = this.color + this.opacity + ')';
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function initParticles() {
+      particlesArray = [];
+      const count = Math.floor((canvas.width * canvas.height) / 18000);
+      for (let i = 0; i < count; i++) {
+        particlesArray.push(new Particle());
+      }
+    }
+    initParticles();
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      for (let i = 0; i < particlesArray.length; i++) {
+        particlesArray[i].update();
+        particlesArray[i].draw();
+      }
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    /* --------------------------------------------------------------------------
+       3. TYPING EFFECT IN HERO SECTION
+       -------------------------------------------------------------------------- */
+    let typingPhrases = [];
+    let phraseIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    let typingTimer = null;
+    const typingTarget = document.getElementById('typingTarget');
+
+    function updateTypingPhrases() {
+      if (currentLang === 'tr') {
+        typingPhrases = [
+          "BT Uzmanı",
+          "Prompt Mühendisi",
+          "Yapay Zeka Çözümleri Uzmanı",
+          "Linux & Windows Sistem Yöneticisi"
+        ];
+      } else {
+        typingPhrases = [
+          "IT Mutaxassisi",
+          "Prompt Injener",
+          "AI Yechimlar Mutaxassisi",
+          "Linux & Windows Tizim Administratori"
+        ];
+      }
+      phraseIndex = 0;
+      charIndex = 0;
+      isDeleting = false;
+      if (typingTimer) clearTimeout(typingTimer);
+      typeEffect();
+    }
+
+    function typeEffect() {
+      if (!typingPhrases.length) return;
+      const currentPhrase = typingPhrases[phraseIndex];
+      if (isDeleting) {
+        typingTarget.textContent = currentPhrase.substring(0, charIndex - 1);
+        charIndex--;
+      } else {
+        typingTarget.textContent = currentPhrase.substring(0, charIndex + 1);
+        charIndex++;
+      }
+
+      let speed = isDeleting ? 40 : 80;
+
+      if (!isDeleting && charIndex === currentPhrase.length) {
+        speed = 2000;
+        isDeleting = true;
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        phraseIndex = (phraseIndex + 1) % typingPhrases.length;
+        speed = 500;
+      }
+
+      typingTimer = setTimeout(typeEffect, speed);
+    }
+
+    /* --------------------------------------------------------------------------
+       4. STICKY NAVBAR & ACTIVE SECTION INDICATOR
+       -------------------------------------------------------------------------- */
+    const navbar = document.getElementById('navbar');
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 40) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    /* --------------------------------------------------------------------------
+       5. MOBILE MENU NAVIGATION TOGGLE
+       -------------------------------------------------------------------------- */
+    const mobileNavToggle = document.getElementById('mobileNavToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    mobileNavToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+
+    /* --------------------------------------------------------------------------
+       6. ACCORDION TOGGLE FOR PREVIOUS WORK EXPERIENCES
+       -------------------------------------------------------------------------- */
+    function togglePrevExperience() {
+      const btn = document.getElementById('prevExpToggleBtn');
+      const panel = document.getElementById('prevExpPanel');
+      if (btn && panel) {
+        btn.classList.toggle('active');
+        panel.classList.toggle('open');
+      }
+    }
+
+    /* --------------------------------------------------------------------------
+       7. SCROLL REVEAL & ANIMATED PROGRESS BARS
+       -------------------------------------------------------------------------- */
+    const observerOptions = { threshold: 0.2 };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const fills = entry.target.querySelectorAll('.skill-bar-fill');
+          fills.forEach(fill => {
+            const w = fill.getAttribute('data-width');
+            if (w) fill.style.width = w;
+          });
+
+          const metrics = entry.target.querySelectorAll('.metric-number[data-target]');
+          metrics.forEach(metric => {
+            const target = parseInt(metric.getAttribute('data-target'));
+            let count = 0;
+            const step = Math.ceil(target / 40);
+            const counterInterval = setInterval(() => {
+              count += step;
+              if (count >= target) {
+                metric.textContent = target + '%';
+                clearInterval(counterInterval);
+              } else {
+                metric.textContent = count + '%';
+              }
+            }, 30);
+          });
+        }
+      });
+    }, observerOptions);
+
+    sections.forEach(section => observer.observe(section));
+
+    /* --------------------------------------------------------------------------
+       8. RESUME MODAL CONTROLLER
+       -------------------------------------------------------------------------- */
+    const resumeModal = document.getElementById('resumeModal');
+    function openResumeModal() {
+      resumeModal.classList.add('active');
+    }
+    function closeResumeModal() {
+      resumeModal.classList.remove('active');
+    }
+
+    /* --------------------------------------------------------------------------
+       9. TOAST NOTIFICATION & COPY PHONE
+       -------------------------------------------------------------------------- */
+    function showToast(message) {
+      const toast = document.getElementById('toastNotification');
+      const toastMessage = document.getElementById('toastMessage');
+      toastMessage.textContent = message;
+      toast.classList.add('active');
+      setTimeout(() => {
+        toast.classList.remove('active');
+      }, 3000);
+    }
+
+    function copyPhoneNumber() {
+      const phone = "+998998388180";
+      navigator.clipboard.writeText(phone).then(() => {
+        showToast(translations[currentLang].toast_phone_copied);
+      }).catch(() => {
+        showToast("Phone: +998 99 838 81 80");
+      });
+    }
+
+    /* --------------------------------------------------------------------------
+       10. AI TWIN CHAT BOX ENGINE
+       -------------------------------------------------------------------------- */
+    const chatMessages = document.getElementById('chatMessages');
+    const chatInput = document.getElementById('chatInput');
+    const typingIndicator = document.getElementById('typingIndicator');
+    const sendBtn = document.getElementById('sendBtn');
+
+    function scrollToBottom() {
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function appendMessage(sender, text, isError = false) {
+      const row = document.createElement('div');
+      row.className = `message-row ${sender} ${isError ? 'error' : ''}`;
+      
+      const bubble = document.createElement('div');
+      bubble.className = 'message-bubble';
+      bubble.textContent = text;
+      
+      row.appendChild(bubble);
+      chatMessages.appendChild(row);
+      scrollToBottom();
+    }
+
+    function showTyping() {
+      typingIndicator.style.display = 'flex';
+      scrollToBottom();
+    }
+
+    function hideTyping() {
+      typingIndicator.style.display = 'none';
+    }
+
+    async function sendQuestion(messageText) {
+      if (!messageText.trim()) return;
+
+      appendMessage('user', messageText);
+      chatInput.value = '';
+      chatInput.disabled = true;
+      sendBtn.disabled = true;
+
+      showTyping();
+
+      try {
+        const response = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: messageText, lang: currentLang })
+        });
+
+        const data = await response.json();
+        hideTyping();
+
+        if (response.ok && data.reply) {
+          appendMessage('ai', data.reply);
+        } else {
+          const errorMsg = data.details ? `${data.error} Details: ${data.details}` : (data.error || "Xatolik yuz berdi.");
+          appendMessage('error', `⚠️ Note: ${errorMsg}`, true);
+        }
+      } catch (err) {
+        hideTyping();
+        appendMessage('ai', currentLang === 'tr' 
+          ? `Ben Mahmudjonov Fayzulloh. Doğum tarihim 10.04.2006 (${calculatedUserAge} yaşındayım). Prompt Mühendisliği ve BT sistemlerine odaklanıyorum. Eğitimimi HAAD Eğitim Merkezi'nde aldım.`
+          : `Men Mahmudjonov Fayzulloh. Tug'ilgan sanam 10.04.2006 (${calculatedUserAge} yoshdaman). Prompt Injenering va IT tizimlariga ixtisoslashganman. Ta'limim HAAD O'quv Markazida.`);
+      } finally {
+        chatInput.disabled = false;
+        sendBtn.disabled = false;
+        chatInput.focus();
+      }
+    }
+
+    function handleChatSubmit(event) {
+      event.preventDefault();
+      const text = chatInput.value;
+      sendQuestion(text);
+    }
+
+    function askQuickQuestion(questionText) {
+      sendQuestion(questionText);
+    }
+
+    function clearChat() {
+      chatMessages.innerHTML = `
+        <div class="message-row ai">
+          <div class="message-bubble">
+            ${translations[currentLang].chat_reset_msg}
+          </div>
+        </div>
+      `;
+    }
+
+    /* Initial Page Load Setup */
+    document.addEventListener('DOMContentLoaded', () => {
+      setLanguage(currentLang);
+    });
+  </script>
+</body>
+</html>
